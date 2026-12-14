@@ -1,17 +1,17 @@
 {
   "schemaVersion": 1,
   "authorId": "TSoiF94AAAAJ",
-  "totalCitations": 128,
+  "totalCitations": 129,
   "hindex": 7,
   "i10index": 7,
   "citationsByScholarId": {
-    "MXK_kJrjxJIC": 26,
+    "MXK_kJrjxJIC": 27,
     "eQOLeE2rZwMC": 21,
-    "2osOgNQ5qMEC": 21,
+    "2osOgNQ5qMEC": 20,
     "d1gkVwhDpl0C": 19,
     "YsMSGLbcyi4C": 14,
+    "4TOpqqG69KYC": 11,
     "Tyk-4Ss8FVUC": 11,
-    "4TOpqqG69KYC": 10,
     "4DMP91E08xMC": 4,
     "M3ejUd6NZC8C": 2,
     "dhFuZR0502QC": 0,
@@ -25,6 +25,6 @@
     "_FxGoFyzp5QC": 0,
     "qxL8FJ1GzNcC": 0
   },
-  "fetchedAt": "2026-11-18T18:50:58.591Z",
+  "fetchedAt": "2026-12-14T01:54:12.544Z",
   "source": "google-scholar"
 }
